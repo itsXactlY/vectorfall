@@ -18,4 +18,4 @@ R.group("machine", "Machine — the GPU itself", "machine")
 R.group("lineage", "Lineage — this card against the TOP500 and the Crays", "lineage")
 R.group("console", "Console — your own code on the card", "console")
 
-from . import text, vlm, photo, sound, data, sim, plan, reservoir, fractal, life, machine, console, particles, forces, lineage, custom, problems, labtpl  # noqa: E402,F401
+from . import text, vlm, photo, sound, data, shm, quant, sim, plan, reservoir, fractal, life, machine, console, particles, forces, lineage, custom, problems, labtpl  # noqa: E402,F401

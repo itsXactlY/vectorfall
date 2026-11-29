@@ -232,7 +232,7 @@ def backtest(world, paths=300, seed=0, job=None):
         trend.append(np.abs(a - H * tb.mean_all))
         n_cases += ids.size
         if job:
-            job.step("backtest {}/{}".format(oi + 1, len(origins)), (oi + 1) / len(origins))
+            job.step((oi + 1) / float(len(origins)), "backtest {}/{}".format(oi + 1, len(origins)))
     res = {}
     base = float(np.concatenate(nochange).mean())
     tr = float(np.concatenate(trend).mean())
